@@ -2940,7 +2940,9 @@ a:hover .hp-btn, .hp-btn:hover { background: #1d4ed8; }
 .hp-btn--red { background: #e11d1d; }
 a:hover .hp-btn--red { background: #c21414; }
 .hp-btn--white { background: #fff; color: #2563eb; }
-.hp-btn--white:hover { background: #eef4ff; }
+.hp-btn--white:hover, a:hover .hp-btn--white { background: #eef4ff; color: #2563eb; }
+.hp-launch .hp-btn, .hp-launch .hp-btn--white { background: #f97316; color: #fff; }
+.hp-launch:hover .hp-btn, .hp-launch .hp-btn:hover { background: #ea580c; color: #fff; }
 
 /* Three promo cards */
 .hp-promos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
