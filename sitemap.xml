@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://www.ensignmanufacturing.co.uk/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -37,7 +37,7 @@
   <!-- Product Category Pages -->
   <url>
     <loc>https://www.ensignmanufacturing.co.uk/fabricated-valves</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -148,6 +148,12 @@
   <url>
     <loc>https://www.ensignmanufacturing.co.uk/flap-valve</loc>
     <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.ensignmanufacturing.co.uk/blast-gate</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
