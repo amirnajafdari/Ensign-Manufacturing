@@ -3215,3 +3215,10 @@ a:hover .hp-btn--red { background: #c21414; }
   .hp-launch__imgs { min-height: 240px; }
   .hp-launch__img { bottom: 16px; }
 }
+
+/* Size rows with many options (e.g. Blast Gate) */
+.vprod__variants--many { flex-wrap: wrap; }
+.vprod__variants--many .vprod__variant { padding: 10px 14px; white-space: nowrap; }
+
+.vprod__props-note { font-size: 13px; line-height: 1.55; color: #6b7280; margin: -8px 0 20px; }
+#dimTable[hidden] { display: none; }
