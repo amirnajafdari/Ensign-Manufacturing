@@ -78,6 +78,7 @@ const SITE_PRODUCTS = [
   ['Double Dump Valve', 'double-dump-valve', 'Fabricated Valves'],
   ['Flap Valve', 'flap-valve', 'Fabricated Valves'],
   ['Blast Gate', 'blast-gate', 'Fabricated Valves'],
+  ['Fabricated Gate Valve (High Seal)', 'fabricated-gate-valve-high-seal', 'Fabricated Valves'],
   ['Actuator Square Louver Damper', 'actuator-square-louver-damper', 'Fabricated Valves'],
   ['Manual Square Louver Damper', 'valve-square-louver', 'Fabricated Valves'],
   ['Butterfly Damper Valve', 'valve-butterfly', 'Fabricated Valves'],
